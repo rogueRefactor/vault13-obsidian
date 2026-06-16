@@ -1,0 +1,2 @@
+- A knowledge base for me that is crystallized. Like a website, which codex completely maintains and I do the job of instructing it how to make it look and the content. But I dont code much. But I still need to know the structure to make it scale.
+- 

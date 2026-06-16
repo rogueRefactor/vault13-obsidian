@@ -1,0 +1,7 @@
+- [[I want to learn]]
+- [[Planned Topics]]
+- [[Key Technologies]]
+- [[Project Ideas]]
+- [[BrainDump]]
+- [[Articles]]
+- 
